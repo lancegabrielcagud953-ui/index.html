@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Student Portfolio</title>
+<!-- All the colors, fonts and layout are in style.css -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #FAEBD7;">
+<!-- ============ FIXED HEADER AND NAVIGATION ============ -->
+<div class="fixed-header" id="fixedHeader">
+ <header class="glow-box">
+ <h1>My Student Portfolio</h1>
+ <p>A Little Introduction About Myself</p>
+ </header>
+ <nav>
+ <a href="#home" class="active">Home</a>
+ <a href="#about">About</a>
+ <a href="#academics">Academics</a>
+ <a href="#achievements">Achievements</a>
+ <a href="#contact">Contact</a>
+ </nav>
+ <!-- Moving gradient line under the menu -->
+ <div class="accent-bar"></div>
+</div>
+<!-- ============ HOME BANNER (image slider) ============ -->
+<section class="banner" id="home" aria-label="Home banner image slider">
+ <div class="banner-slider" id="bannerSlider">
+ <img src="Lance1.jpg" alt="Portfolio banner image 1" class="banner-slide active" Style ="width:150px; height:auto;">
+ <img src="Lance2.jpg" alt="Portfolio banner image 2" class="banner-slide" Style ="width:150px; height:auto;">
+ <img src="Lance3.jpg" alt="Portfolio banner image 3" class="banner-slide" Style ="width:150px; height:auto;">
+ </div>
+ <div class="banner-overlay"></div>
+ <div class="banner-content">
+ <h2>Welcome to My Personal Portfolio!</h2>
+ <p>
+ Get to know me, my interests, my goals,
+ and my journey as a student.
+ </p>
+ <a href="#about" class="banner-button">
+ Discover My Story
+ </a>
+</div>
+ <div class="banner-controls" aria-label="Banner slider controls">
+ <button class="banner-arrow" type="button" id="bannerPrev" aria-label="Previous 
+banner">&#8249;</button>
+ <div class="banner-dots" id="bannerDots" aria-label="Choose banner image"></div>
+ <button class="banner-arrow" type="button" id="bannerNext" aria-label="Next 
+banner">&#8250;</button>
+ </div>
+</section>
+<main>
+ <!-- ============ ABOUT ============ -->
+ <section class="section" id="about">
+ <div class="about-container">
+ <div class="about-profile">
+ <img
+ src="Lance4.jpg"
+alt="My Profile Picture"
+class="profile-image"
+style="border-radius: 50%; width:150px; height: 150px; object-fit: cover;" >
+ 
+ <div class="about-info">
+ <span class="small-heading">Get to Know Me</span>
+ <h2>Lance Gabriel J Cagud</h2>
+ <p>
+ Hello! I am a college student who enjoys learning
+new things, exploring technology, and developing
+my skills.
+ </p>
+ <span class="profile-tag">
+ Future IT Professional
+ </span>
+ <div class="profile-quote">
+ "Future IT professional and hacking."
+ <strong>— My Personal Motto</strong>
+ </div>
+ </div>
+ </div>
+ <!-- Course, year level and interests -->
+ <div class="info-grid">
+ <div class="info-card">
+ <div class="info-icon"> </div>
+ <div>
+<h3>Course</h3>
+<p>BS Information Technology</p>
+ </div>
+ </div>
+ <div class="info-card">
+ <div class="info-icon"> </div>
+ <div>
+ <h3>Year Level</h3>
+<p>1st Year College</p>
+ </div>
+ </div>
+ <div class="info-card">
+ <div class="info-icon"> </div>
+ <div>
+ <h3>Interests</h3>
+<p>Technology and Programming</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+ <!-- ============ ACADEMICS ============ -->
+ <section class="section content-card" id="academics">
+ <h2 class="section-title">My Academic Journey</h2>
+ <p>
+ I am currently studying at the University of Antique under
+ the College of Computing and Information Sciences. My
+ academic journey allows me to develop my knowledge.
+ </p>
+ <!-- Goal box with an ORDERED LIST (1, 2, 3...) -->
+ <div class="journey-box glow-box">
+ <h3> My Personal Goal</h3>
+ <p>Become a succesfull IT Professional.
+ </p>
+ <h4>My Steps to Success</h4>
+ <ol class="steps-list">
+ <li>Finish my lessons and activities on time.</li>
+ <li>Practice coding a little every day.</li>
+ <li>Build small projects to apply what I learn.</li>
+ <li>Ask questions and learn from my classmates and teachers.</li>
+ </ol>
+ </div>
+ <!-- TABLE -->
+ <h2 class="section-title spaced">My Tech Toolkit</h2>
+<p class="section-description">Java,HTML,VS Code.
+ </p>
+ <div class="table-wrap">
+ <table class="toolkit-table">
+ <thead>
+ <tr>
+ <th>Tool</th>
+<th>Used For</th>
+<th>How Often</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>Visual studio code</td>
+ <td>Coding on my Laptop</td>
+<td><span class="badge">Daily</span></td>
+ </tr>
+<tr>
+ <td> Google Chrome</td>
+ <td>Testing my web pages</td>
+<td><span class="badge">Daily</span></td>
+ </tr>
+<tr>
+ <td> GitHub</td>
+ <td>Saving my projects</td>
+<td><span class="badge badge-soft">Weekly</span></td>
+ </tr>
+<tr>
+ <td> Canva</td>
+ <td>Designing posters</td>
+<td><span class="badge badge-soft">Weekly</span></td>
+ </tr>
+<tr>
+ <td> MS Word</td>
+ <td>Writing reports</td>
+<td><span class="badge badge-soft">Weekly</span></td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+ <!-- Skills -->
+ <h2 class="section-title spaced">My Skills</h2>
+ <p class="section-description">Programming,Teamwork
+ </p>
+ <div class="skills-grid">
+ <div class="skill-item">
+ <h3>HTML and CSS</h3>
+ <div class="skill-bar">
+ <div class="skill-progress" style="width:75%;"></div>
+ </div>
+ </div>
+ <div class="skill-item">
+ <h3>Programming</h3>
+ <div class="skill-bar">
+ <div class="skill-progress" style="width:60%;"></div>
+ </div>
+ </div>
+ <div class="skill-item">
+ <h3>Communication</h3>
+<div class="skill-bar">
+ <div class="skill-progress" style="width:80%;"></div>
+ </div>
+ </div>
+ <div class="skill-item">
+ <h3>Problem Solving</h3>
+ <div class="skill-bar">
+ <div class="skill-progress" style="width:70%;"></div>
+ </div>
+ </div>
+ </div>
+ <!-- UNORDERED LIST (bullets) -->
+ <h2 class="section-title spaced">What I Am Learning</h2>
+ <p class="section-description">
+ These are some topics I am studying right now.
+ </p>
+ <ul class="learning-list">
+ <li>HTML and CSS for building web pages</li>
+ <li>Basic programming logic</li>
+ <li>How computers work</li>
+ <li>Good study habits</li>
+ <li>Teamwork and communication</li>
+ <li>Staying safe online</li>
+ </ul>
+ <!-- Hobbies (also an unordered list) -->
+ <h2 class="section-title spaced">My Hobbies and Interests</h2>
+ <p>Gaming,Basketball
+ </p>
+ <ul class="interest-list">
+ <li class="interest"> Playing Games</li>
+ <li class="interest"> Coding</li>
+ <li class="interest"> Listening to Music</li>
+ <li class="interest"> Playing Sports</li>
+ <li class="interest"> Traveling</li>
+ </ul>
+ <!-- FUN FACTS: tap a card to flip it. Each card is one fun fact. -->
+ <div class="fun-facts-box glow-box spaced">
+ <h3> Fun Facts About Me</h3>
+ <p class="fun-intro">Tap a card to flip it and discover something about me!</p>
+ <div class="fact-grid">
+ <div class="flip-card" role="button" tabindex="0" aria-label="Flip card: 
+Learning">
+ <div class="flip-inner">
+ <div class="flip-front">
+ <span class="fact-emoji"> </span>
+ <h4>Learning</h4>
+<small>Tap to flip</small>
+ </div>
+<div class="flip-back">
+ <p>I enjoy learning new technologies.</p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card" role="button" tabindex="0" aria-label="Flip card: 
+Favorite subject">
+ <div class="flip-inner">
+ <div class="flip-front">
+ <span class="fact-emoji"> </span>
+ <h4>Favorite Subject</h4>
+<small>Tap to flip</small>
+ </div>
+<div class="flip-back">
+ <p>My favorite subject is related to information technology.</p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card" role="button" tabindex="0" aria-label="Flip card: Music">
+ <div class="flip-inner">
+ <div class="flip-front">
+ <span class="fact-emoji"> </span>
+ <h4>Hobbies</h4>
+<small>Tap to flip</small>
+ </div>
+<div class="flip-back">
+ <p>I can spend hours to play basketball.</p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card" role="button" tabindex="0" aria-label="Flip card: 
+Adventure">
+ <div class="flip-inner">
+ <div class="flip-front">
+ <span class="fact-emoji"> </span>
+ <h4>Adventure</h4>
+<small>Tap to flip</small>
+ </div>
+<div class="flip-back">
+ <p>I enjoy exploring new places and meeting new people.</p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card" role="button" tabindex="0" aria-label="Flip card: Big 
+dream">
+ <div class="flip-inner">
+ <div class="flip-front">
+ <span class="fact-emoji"> </span>
+ <h4>Big Dream</h4>
+<small>Tap to flip</small>
+ </div>
+<div class="flip-back">
+ <p>One of my biggest dreams is to become successful in my chosen 
+career.</p>
+ </div>
+ </div>
+ </div>
+ <div class="flip-card" role="button" tabindex="0" aria-label="Flip card: Family 
+and friends">
+ <div class="flip-inner">
+ <div class="flip-front">
+ <span class="fact-emoji"> </span>
+ <h4>Family and Friends</h4>
+<small>Tap to flip</small>
+ </div>
+<div class="flip-back">
+ <p>I love spending time with my friends and family.</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ <div class="fun-buttons">
+ <button class="fun-button" type="button" onclick="flipAllCards()">Flip 
+All</button>
+ <button class="fun-button fun-button-outline" type="button" 
+onclick="resetCards()">Reset</button>
+ </div>
+ </div>
+ </section>
+ <!-- ============ ACHIEVEMENTS ============ -->
+<section class="section content-card" id="achievements">
+    <h2 class="section-title">My Achievements</h2>
+
+    <p class="achievement-intro">
+        Here are some of my achievements and accomplishments
+        during my first year in college.
+    </p>
+
+    <div class="achievement-container">
+
+        <div class="achievement-card">
+            <h3>🎓 First year</h3>
+            <p>Successfully completed my first year of college.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>💻 Programming Skills</h3>
+            <p>Learned the basics of Java programming and coding.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>🌐 Website Development</h3>
+            <p>Created my first personal website using HTML.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>🤝 Teamwork</h3>
+            <p>Participated in group activities and school projects.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>🖥️ Computer Knowledge</h3>
+            <p>Developed basic knowledge of computer systems and networking.</p>
+        </div>
+
+        <div class="achievement-card">
+            <h3>⭐ Personal Growth</h3>
+            <p>Improved my confidence, communication, and problem-solving skills.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+ <section class="section content-card" id="contact">
+ <h2 class="section-title">Get in Touch</h2>
+ <p class="contact-intro">
+ Feel free to connect with me through the following platforms.
+ </p>
+ <div class="contact-wrapper">
+ <!-- LEFT: my contact information -->
+ <div class="contact-info-card glow-box">
+ <div class="contact-profile">
+ <img
+ src="Lance5.jpg"
+alt="My contact profile photo"
+class="contact-image"
+style="border-radius:50%; width:150px !important; height: 150px !important; object-fit: cover; object-position: center top";
+ >
+ <h3>Let's Connect!</h3>
+<p class="contact-tagline">I would love to hear from you.</p>
+ </div>
+ </div>
+ <ul class="contact-list">
+ <li>
+ <span class="contact-icon"> </span>
+ <div>
+ <strong>Email Address</strong>
+<p id="myEmail">lancegabrielcagud953@gmail.com</p>
+ </div>
+ </li>
+ <li>
+ <span class="contact-icon"> </span>
+ <div>
+ <strong>Mobile Number</strong>
+<p>09973029624</p>
+ </div>
+ </li>
+ <li>
+ <span class="contact-icon"> </span>
+ <div>
+ <strong>Location</strong>
+<p>Antique, Philippines</p>
+ </div>
+ </li>
+ </ul>
+ <!-- Social media links: replace "yourusername" with your own -->
+ <div class="social-links">
+ <h4>Connect With Me</h4>
+ <!-- ======= CONTACT SECTION ======= -->
+<section class="section content-card" id="contact">
+
+  <div class="contact-wrapper">
+
+    <!-- GitHub -->
+    <a href="https://github.com/lancegabrielcagud953-ui?tab=repositories#:~:text=New-,lancegabrielcagud953,-%2Dui%20doesn%E2%80%99t%20have" target="_blank" rel="noopener noreferrer" class="social-link">
+      <svg viewBox="0 0 24 24" aria-hidden="true" style="width: 32px; height: 32px;">
+        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.111.82-.261.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.609-2.805 5.624-5.475 5.921.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.573 4.77-1.589 8.195-6.086 8.195-11.379 0-6.627-5.373-12-12-12z"/>
+      </svg>
+      GitHub
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.instagram.com/urlance_zero?lqvp=MW5kNDF3czhhZ2thOQ==
+/" target="_blank" rel="noopener noreferrer" class="social-link">
+      <svg viewBox="0 0 24 24" aria-hidden="true" style="width: 32px; height: 32px;">
+        <path d="M20.45 24H3.55C2.155 24 1 22.845 1 21.45V3.55C1 2.155 2.155 1 3.55 1h16.9C22.845 1 24 2.155 24 3.55v16.9c0 1.395-1.155 2.55-2.55 2.55zM5.475 8.745H2.445v12.765h3.03V8.745zm1.515 0h3.03v12.765h-3.03V8.745zm1.695 0h2.88v1.74h.045c.405-.765 1.395-1.575 2.865-1.575 3.075 0 3.645 2.025 3.645 4.665v7.935h-3.03v-7.05c0-1.68-.03-3.84-2.34-3.84-2.34 0-2.7 1.83-2.7 3.72v7.17h-3.03V8.745z"/>
+      </svg>
+      LinkedIn
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/1CXFVTZ5DC/" target="_blank" rel="noopener noreferrer" class="social-link">
+      <svg viewBox="0 0 24 24" aria-hidden="true" style="width: 32px; height: 32px;">
+        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+      </svg>
+      Facebook
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/urlance_zero?lqvp=MW5kNDF3czhhZ2thOQ==
+" target="_blank" rel="noopener noreferrer" class="social-link">
+      <svg viewBox="0 0 24 24" aria-hidden="true" style="width: 32px; height: 32px;">
+        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.666.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.666-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+      </svg>
+      Instagram
+    </a>
+
+  </div>
+</section>
+
+ 
+</div>
+ <!-- RIGHT: simple contact form -->
+ <div class="contact-form-box">
+ <h3> Send Me a Message</h3>
+ <p class="form-intro">Fill in the form and tap Send.</p>
+ <form id="contactForm" onsubmit="sendMessage(event)">
+<div class="form-row">
+ <div class="form-group">
+ <label for="visitorName">Your Name</label>
+<input type="text" id="visitorName" placeholder="Enter your name" 
+autocomplete="name" required>
+ </div>
+ <div class="form-group">
+ <label for="visitorEmail">Your Email</label>
+<input type="email" id="visitorEmail" placeholder="Enter your email" 
+autocomplete="email" required>
+ </div>
+ </div>
+ <div class="form-group">
+ <label for="reason">Reason for Messaging</label>
+<select id="reason">
+ <option>Just saying hello</option>
+<option>I have a question</option>
+<option>Let's work together</option>
+ </select>
+ </div>
+ <div class="form-group">
+ <label for="visitorMessage">Your Message</label>
+<textarea id="visitorMessage" rows="5" placeholder="Type your message 
+here..." required></textarea>
+ </div>
+ <button type="submit" class="submit-button">Send Message</button>
+ <p class="form-note">Your email app will open with your message ready to 
+send.</p>
+ <p class="form-message" id="formMessage"></p>
+ </form>
+ </div>
+ </div>
+ <!-- IT Profile: opens the PDF in a new tab -->
+ <div class="download-profile">
+ <div class="download-icon"> </div>
+ <div class="download-info">
+ <h3>My IT Profile</h3>
+ <p>
+ Explore my educational background, technical skills,
+projects, and other IT-related qualifications.
+ </p>
+ </div>
+ <div class="profile-actions">
+ <a
+ href="Lance.pdf"
+target="_blank"
+rel="noopener noreferrer"
+class="view-profile-button"
+ >
+ <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+<path d="M12 5c-5.2 0-9.3 4.4-10.8 6.5a.8.8 0 0 0 0 1C2.7 14.6 6.8 19 12 
+19s9.3-4.4 10.8-6.5a.8.8 0 0 0 0-1C21.3 9.4 17.2 5 12 5zm0 11.5a5 5 0 1 1 0-10 5 5 0 0 1 0 
+10zm0-2.2a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6z"/>
+ </svg>
+View IT Profile
+ </a>
+ </div>
+ </div>
+ </section>
+</main>
+<!-- ============ FOOTER ============ -->
+<footer class="glow-box">
+ <div class="accent-bar footer-bar"></div>
+ <div class="footer-divider"><span>✦</span></div>
+ <p class="footer-name">Created by: Lance Gabriel J Cagud</p>
+ <p>
+ &copy; 2026 My Student Portfolio.
+ All Rights Reserved.
+ </p>
+ <p class="footer-note">Made with using HTML and CSS</p>
+</footer>
+<!-- Back to top button -->
+<button
+ class="back-to-top"
+ id="backToTop"
+ onclick="scrollToTop()"
+ title="Back to Top"
+
+ ↑
+</button>
+<script>
+// ============ 1. KEEP CONTENT BELOW THE FIXED HEADER ============
+const fixedHeader = document.getElementById("fixedHeader");
+function updateHeaderOffset() {
+ const headerHeight = fixedHeader.offsetHeight;
+ document.body.style.paddingTop = headerHeight + "px";
+ document.documentElement.style.setProperty("--header-height", headerHeight + "px");
+}
+updateHeaderOffset();
+window.addEventListener("load", updateHeaderOffset);
+window.addEventListener("resize", updateHeaderOffset);
+// ============ 2. BANNER IMAGE SLIDER ============
+const bannerSlider = document.getElementById("bannerSlider");
+const bannerDots = document.getElementById("bannerDots");
+const bannerPrev = document.getElementById("bannerPrev");
+const bannerNext = document.getElementById("bannerNext");
+let bannerSlides = Array.from(bannerSlider.querySelectorAll(".banner-slide"));
+let activeBanner = 0;
+let bannerTimer;
+// If an image file is missing, hide it so the slider still works.
+bannerSlides.forEach(function(slide) {
+ function hideMissingSlide() {
+ slide.classList.add("unavailable");
+ slide.style.display = "none";
+ refreshBannerSlides();
+ }
+ slide.addEventListener("error", hideMissingSlide);
+ if (slide.complete && slide.naturalWidth === 0) {
+ hideMissingSlide();
+ }
+});
+function refreshBannerSlides() {
+ bannerSlides = Array.from(bannerSlider.querySelectorAll(".banner-slide:not(.unavailable)"));
+ if (activeBanner >= bannerSlides.length) activeBanner = 0;
+ createBannerDots();
+ showBanner(activeBanner);
+ // Hide the arrows when there is only one image
+ const showArrows = bannerSlides.length > 1;
+ bannerPrev.style.display = showArrows ? "inline-block" : "none";
+ bannerNext.style.display = showArrows ? "inline-block" : "none";
+}
+function createBannerDots() {
+ bannerDots.innerHTML = "";
+ bannerSlides.forEach(function(slide, index) {
+ const dot = document.createElement("button");
+ dot.type = "button";
+ dot.className = "banner-dot";
+ dot.setAttribute("aria-label", "Show banner image " + (index + 1));
+ dot.addEventListener("click", function() {
+ showBanner(index);
+ restartBannerTimer();
+ });
+ bannerDots.appendChild(dot);
+ });
+}
+function showBanner(index) {
+ if (!bannerSlides.length) return;
+ activeBanner = (index + bannerSlides.length) % bannerSlides.length;
+ bannerSlides.forEach(function(slide, slideIndex) {
+ slide.classList.toggle("active", slideIndex === activeBanner);
+ });
+ Array.from(bannerDots.children).forEach(function(dot, dotIndex) {
+ dot.classList.toggle("active", dotIndex === activeBanner);
+ });
+}
+function nextBanner() {
+ showBanner(activeBanner + 1);
+}
+function previousBanner() {
+ showBanner(activeBanner - 1);
+}
+// Change the image automatically every 5 seconds
+function restartBannerTimer() {
+clearInterval(bannerTimer);
+ if (bannerSlides.length > 1) {
+ bannerTimer = setInterval(nextBanner, 5000);
+ }
+}
+bannerNext.addEventListener("click", function() {
+ nextBanner();
+ restartBannerTimer();
+});
+bannerPrev.addEventListener("click", function() {
+ previousBanner();
+ restartBannerTimer();
+});
+refreshBannerSlides();
+restartBannerTimer();
+// ============ 3. FUN FACTS (flipping cards) ============
+// Each card flips on its own when you tap it.
+// To change a fact, edit the text inside the card in index.html.
+const flipCards = document.querySelectorAll(".flip-card");
+flipCards.forEach(function(card) {
+ // Tap or click
+ card.addEventListener("click", function() {
+ card.classList.toggle("flipped");
+ });
+ // Keyboard (Enter or Space)
+ card.addEventListener("keydown", function(event) {
+ if (event.key === "Enter" || event.key === " ") {
+ event.preventDefault();
+ card.classList.toggle("flipped");
+ }
+ });
+});
+function flipAllCards() {
+ flipCards.forEach(function(card) {
+ card.classList.add("flipped");
+ });
+}
+function resetCards() {
+ flipCards.forEach(function(card) {
+ card.classList.remove("flipped");
+ });
+}
+// ============ 4. CONTACT FORM ============
+// This opens the visitor's email app with the message already written,
+// addressed to the email shown in the Contact section.
+function sendMessage(event) {
+ event.preventDefault(); // stop the page from reloading
+ const name = document.getElementById("visitorName").value;
+ const email = document.getElementById("visitorEmail").value;
+ const reason = document.getElementById("reason").value;
+ const message = document.getElementById("visitorMessage").value;
+ const myEmail = document.getElementById("myEmail").textContent.trim();
+ const body = message + "\n\nFrom: " + name + " (" + email + ")";
+const link = "mailto:" + myEmail +
+ "?subject=" + encodeURIComponent(reason) +
+"&body=" + encodeURIComponent(body);
+const note = document.getElementById("formMessage");
+
+note.textContent = "Thank you, " + name +
+    "! Your email app will open so you can send your message.";
+
+note.style.display = "block";
+ window.location.href = link;
+}
+// ============ 5. BACK TO TOP BUTTON ============
+const backToTop = document.getElementById("backToTop");
+window.addEventListener("scroll", function() {
+ if (window.scrollY > 300) {
+ backToTop.style.display = "block";
+ } else {
+ backToTop.style.display = "none";
+ }
+});
+function scrollToTop() {
+ window.scrollTo({ top: 0, behavior: "smooth" });
+}
+// ============ 6. MENU LINKS: scroll so the section fits under the header ============
+const navLinks = document.querySelectorAll("nav a");
+let lockActiveUntil = 0;
+function scrollToSection(target) {
+ let position = 0; // the Home banner goes all the way to the top
+ if (target.id !== "home") {
+ // top of the section, minus the fixed header, minus a small space
+ position = target.getBoundingClientRect().top + window.scrollY -
+fixedHeader.offsetHeight - 12;
+ }
+ window.scrollTo({ top: position, behavior: "smooth" });
+}
+// Works for the menu links and for the "Discover My Story" button
+document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+ link.addEventListener("click", function(event) {
+ const target = document.querySelector(this.getAttribute("href"));
+ if (!target) return;
+ event.preventDefault();
+ scrollToSection(target);
+ // Highlight the clicked menu link right away
+ lockActiveUntil = Date.now() + 1000;
+ navLinks.forEach(function(item) {
+ item.classList.toggle("active", item.getAttribute("href") === 
+link.getAttribute("href"));
+ });
+ });
+});
+// Highlight the menu link of the section you are viewing
+const pageSections = document.querySelectorAll("#home, main .section");
+const sectionObserver = new IntersectionObserver(function(entries) {
+ if (Date.now() < lockActiveUntil) return;
+ entries.forEach(function(entry) {
+ if (entry.isIntersecting) {
+ const currentId = entry.target.id;
+ navLinks.forEach(function(link) {
+ link.classList.toggle("active", link.getAttribute("href") === "#" + currentId);
+ });
+ }
+ });
+}, {
+ rootMargin: "-25% 0px -60% 0px",
+ threshold: 0
+});
+pageSections.forEach(function(section) {
+ sectionObserver.observe(section);
+});
+</script>
+</body>
+</html>
+
